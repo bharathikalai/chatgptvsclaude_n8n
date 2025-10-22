@@ -1,0 +1,20 @@
+Corrected Prompt:
+I need an n8n workflow (JSON format) that does the following:
+
+Trigger: When someone sends me a message on WhatsApp.
+
+Actions:
+
+Capture and store the sender’s phone number, message content, and created timestamp in a Google Sheet.
+
+Conditional Logic:
+
+If the message context is about scheduling a meeting, automatically schedule a meeting.
+
+If the message is not related to a meeting, send an automated reply message on WhatsApp containing:
+
+A short message about the product.
+
+An image of the product.
+
+A note saying: “Bharathi will reply to you within 5 minutes.

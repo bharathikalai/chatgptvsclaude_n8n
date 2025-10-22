@@ -1,0 +1,11 @@
+Step 1:
+
+Open a notebook on your PC and write down your requirements clearly.
+
+Step 2:
+
+Use ChatGPT to refine your idea — copy your requirements, paste them into ChatGPT, and ask it to generate a well-structured prompt for you.
+
+Step 3:
+
+Create a free Claude AI account, paste the generated prompt into Claude, and copy the resulting JSON output. Then, paste that JSON into your n8n (cloud or local) workflow.
